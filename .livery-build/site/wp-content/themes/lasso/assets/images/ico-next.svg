@@ -1,0 +1,17 @@
+<svg width="82" height="82" viewBox="0 0 82 82" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 49561">
+<g id="Ellipse 2" filter="url(#filter0_b_1371_1613)">
+<circle cx="41.3998" cy="40.6" r="39.6" fill="white" fill-opacity="0.01"/>
+<circle cx="41.3998" cy="40.6" r="39.6" stroke="#FF7D45" stroke-width="1.8"/>
+</g>
+<path id="Rectangle 68" d="M58.8236 40.5998L59.4642 41.232L60.0881 40.5998L59.4642 39.9677L58.8236 40.5998ZM34.7343 17.472L58.183 41.232L59.4642 39.9677L36.0154 16.2077L34.7343 17.472ZM58.183 39.9677L34.7343 63.7277L36.0154 64.992L59.4642 41.232L58.183 39.9677ZM58.8236 39.6998H23.9756V41.4998H58.8236V39.6998Z" fill="#FF7D45"/>
+</g>
+<defs>
+<filter id="filter0_b_1371_1613" x="-39.1006" y="-39.8999" width="161" height="161" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feGaussianBlur in="BackgroundImageFix" stdDeviation="20"/>
+<feComposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur_1371_1613"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_backgroundBlur_1371_1613" result="shape"/>
+</filter>
+</defs>
+</svg>

@@ -1,0 +1,18 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 49560">
+<g id="Ellipse 3" style="mix-blend-mode:multiply" filter="url(#filter0_b_3003_4116)">
+<circle cx="18" cy="18" r="17" transform="rotate(90 18 18)" stroke="#FF5925" stroke-width="1.5"/>
+</g>
+<g id="Rectangle 68" style="mix-blend-mode:multiply">
+<path d="M26 14L18 21L10 14" stroke="#FF5925" stroke-width="1.5"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_b_3003_4116" x="-39.75" y="-39.75" width="115.5" height="115.5" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feGaussianBlur in="BackgroundImageFix" stdDeviation="20"/>
+<feComposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur_3003_4116"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_backgroundBlur_3003_4116" result="shape"/>
+</filter>
+</defs>
+</svg>

@@ -1,0 +1,170 @@
+{
+  "meta": {
+    "title": "Hugo Espinosa | Desarrollador de software",
+    "description": "Portafolio personal de Hugo Espinosa: experiencia, proyectos, forma de trabajar y un blog sobre desarrollo de software.",
+    "locale": "es"
+  },
+  "person": {
+    "name": "Hugo Espinosa",
+    "firstName": "Hugo",
+    "lastName": "Espinosa",
+    "role": "Desarrollador de software",
+    "location": "Ecuador",
+    "email": "tu-correo@ejemplo.com",
+    "photo": "",
+    "photoAlt": "Retrato de Hugo Espinosa",
+    "socials": [
+      { "label": "LinkedIn", "href": "https://www.linkedin.com/in/hugoespinosa-developer/" },
+      { "label": "GitHub", "href": "https://github.com/" },
+      { "label": "Email", "href": "mailto:tu-correo@ejemplo.com" }
+    ]
+  },
+  "nav": [
+    { "label": "Sobre mí", "href": "/sobre-mi" },
+    { "label": "Experiencia", "href": "/#experiencia" },
+    { "label": "Blog", "href": "/blog" },
+    { "label": "Contacto", "href": "/#contacto" }
+  ],
+  "hero": {
+    "kicker": "Hola, soy Hugo",
+    "title": [
+      { "text": "Construyo " },
+      { "text": "software", "strong": true },
+      { "text": " que resuelve " },
+      { "text": "problemas reales", "strong": true }
+    ],
+    "intro": "Desarrollador que disfruta convertir ideas y procesos de negocio en productos simples, rápidos y fáciles de mantener.",
+    "cards": [
+      { "kicker": "Trayectoria", "title": "Mi experiencia", "href": "/#experiencia" },
+      { "kicker": "Quién soy", "title": "Sobre mí", "href": "/sobre-mi" },
+      { "kicker": "Lo que aprendo", "title": "Leer el blog", "href": "/blog" }
+    ]
+  },
+  "stats": [
+    { "value": "+5", "label": "años construyendo software" },
+    { "value": "+20", "label": "proyectos entregados" },
+    { "value": "∞", "label": "ganas de aprender" }
+  ],
+  "experience": {
+    "kicker": "Trayectoria",
+    "title": "Experiencia",
+    "intro": "Los lugares donde he aprendido, construido y crecido como desarrollador.",
+    "items": [
+      {
+        "year": "2023",
+        "period": "2023 — Hoy",
+        "role": "Desarrollador Full Stack",
+        "company": "Empresa actual",
+        "location": "Ecuador",
+        "summary": "Diseño y desarrollo de aplicaciones internas y herramientas que automatizan procesos del negocio.",
+        "achievements": [
+          "Describe aquí un logro concreto, idealmente con un número.",
+          "Otro resultado del que estés orgulloso.",
+          "Una responsabilidad o tecnología clave del puesto."
+        ],
+        "stack": ["TypeScript", "React", "Node.js", "SQL"]
+      },
+      {
+        "year": "2021",
+        "period": "2021 — 2023",
+        "role": "Desarrollador de software",
+        "company": "Empresa anterior",
+        "location": "Ecuador",
+        "summary": "Desarrollo de funcionalidades de punta a punta, desde la base de datos hasta la interfaz.",
+        "achievements": [
+          "Un proyecto importante que lideraste o en el que participaste.",
+          "Cómo mejoraste el rendimiento, la calidad o la experiencia del usuario."
+        ],
+        "stack": ["JavaScript", "APIs REST", "Git"]
+      },
+      {
+        "year": "2019",
+        "period": "2019 — 2021",
+        "role": "Primeros pasos",
+        "company": "Primer empleo o prácticas",
+        "location": "Ecuador",
+        "summary": "Donde empezó todo: los primeros proyectos reales y las lecciones que todavía aplico.",
+        "achievements": ["Lo que aprendiste en tu primer trabajo como desarrollador."],
+        "stack": ["HTML", "CSS", "JavaScript"]
+      },
+      {
+        "year": "Estudios",
+        "period": "Formación",
+        "role": "Título universitario",
+        "company": "Universidad",
+        "location": "Ecuador",
+        "summary": "Formación en ingeniería o ciencias de la computación, cursos y certificaciones.",
+        "achievements": ["Certificaciones, cursos o bootcamps relevantes."],
+        "stack": []
+      }
+    ]
+  },
+  "quote": {
+    "before": "El buen código no es el más ingenioso, es el que otra persona ",
+    "strong": "entiende",
+    "after": " a la primera.",
+    "author": "Hugo Espinosa."
+  },
+  "aboutBanner": {
+    "title": "Desarrollador, curioso y aprendiz constante",
+    "button": { "label": "Conóceme", "href": "/sobre-mi" },
+    "caption": "Fuera del código",
+    "photo": ""
+  },
+  "skills": {
+    "kicker": "Herramientas",
+    "title": "Con lo que trabajo",
+    "groups": [
+      { "name": "Frontend", "items": ["TypeScript", "React", "Next.js", "Tailwind CSS", "HTML y CSS"] },
+      { "name": "Backend", "items": ["Node.js", "APIs REST", "SQL", "Autenticación", "Integraciones"] },
+      { "name": "Forma de trabajar", "items": ["Git", "Code review", "Testing", "Metodologías ágiles", "Documentación"] }
+    ]
+  },
+  "blog": {
+    "kicker": "Blog",
+    "title": "Últimas publicaciones",
+    "intro": "Notas sobre lo que construyo, lo que rompo y lo que aprendo en el camino.",
+    "button": { "label": "Ver todas", "href": "/blog" },
+    "pageTitle": "Blog",
+    "pageIntro": "Escribo para ordenar ideas: desarrollo web, buenas prácticas, herramientas y aprendizajes del día a día.",
+    "readMore": "Leer artículo",
+    "back": "Volver al blog",
+    "minutes": "min de lectura"
+  },
+  "about": {
+    "kicker": "Sobre mí",
+    "title": [
+      { "text": "Me gusta " },
+      { "text": "entender", "strong": true },
+      { "text": " el problema antes de escribir la primera línea" }
+    ],
+    "paragraphs": [
+      "Soy Hugo Espinosa, desarrollador de software. Me motiva construir herramientas que la gente realmente usa y que le hacen el trabajo más fácil.",
+      "Escribe aquí tu historia: cómo llegaste a la programación, qué te apasiona de tu trabajo y qué tipo de retos buscas. Este texto vive en content/site.json.",
+      "Cuando no estoy programando, me encontrarás aprendiendo algo nuevo, leyendo o compartiendo tiempo con mi gente."
+    ],
+    "valuesTitle": "Cómo trabajo",
+    "values": [
+      { "title": "Claridad primero", "text": "Código legible, nombres honestos y decisiones documentadas. Lo simple escala mejor." },
+      { "title": "Usuario al centro", "text": "Cada funcionalidad existe para resolverle algo a alguien. Empiezo por ahí." },
+      { "title": "Aprender siempre", "text": "La tecnología cambia rápido; la curiosidad es la habilidad que más cuido." },
+      { "title": "Equipo", "text": "Las mejores soluciones salen de conversaciones, revisiones y feedback sincero." }
+    ],
+    "personalTitle": "Fuera del código",
+    "personal": [
+      { "label": "Me encanta", "text": "Tus pasatiempos favoritos." },
+      { "label": "Estoy leyendo", "text": "Un libro que te esté gustando." },
+      { "label": "Estoy aprendiendo", "text": "La tecnología o habilidad que estás explorando." }
+    ]
+  },
+  "contact": {
+    "title": "¿Construimos algo juntos?",
+    "text": "Estoy abierto a nuevos proyectos, colaboraciones y conversaciones sobre tecnología. Escríbeme y te respondo lo antes posible.",
+    "strong": "Hablemos.",
+    "button": { "label": "Escríbeme", "href": "mailto:tu-correo@ejemplo.com" }
+  },
+  "footer": {
+    "tagline": "Desarrollador de software.",
+    "rights": "Todos los derechos reservados."
+  }
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="48px" viewBox="0 0 48 48" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>ico-arrow-prev</title>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="ico-arrow-prev" transform="translate(1, 1)">
+            <g id="Ellipse-2">
+                <circle id="Oval" fill-opacity="0.01" fill="#FFFFFF" fill-rule="nonzero" cx="23" cy="23" r="23"></circle>
+                <circle id="Oval" stroke="#FF5925" stroke-width="1.5" fill="#F4F4F4" cx="23" cy="23" r="23"></circle>
+            </g>
+            <path d="M19.5004,9.1997 L33.1196,22.9997 M33.1196,22.9997 L19.5004,36.7997 M33.1196,22.9997 L12.8796,22.9997" id="Rectangle-68" stroke="#FF5925" stroke-width="1.5"></path>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,132 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+@source not "../.livery-build";
+@source not "../legacy";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 96px;
+  }
+  body {
+    @apply bg-ink font-sans text-ink antialiased;
+  }
+  ::selection {
+    @apply bg-accent text-white;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-blue);
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  /* Paper grain laid over a section's background color. */
+  .paper {
+    position: relative;
+    isolation: isolate;
+  }
+  .paper::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    opacity: 0.35;
+    mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .35 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  .paper-dark::before {
+    mix-blend-mode: screen;
+    opacity: 0.18;
+  }
+
+  /* Pill button: the dot on the right grows into a circle with an arrow on hover. */
+  .pill {
+    @apply relative inline-flex min-h-[59px] items-center rounded-full border-[1.8px] border-current py-4 pr-[61px] pl-[23px] whitespace-nowrap no-underline;
+    @apply text-[18px] leading-none font-medium uppercase md:text-[20px];
+    backdrop-filter: blur(20px);
+  }
+  .pill > span {
+    transform: translateY(2px);
+  }
+  .pill::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 24px;
+    width: 10px;
+    height: 10px;
+    border-radius: 999px;
+    background: currentColor;
+    transform: translateY(-50%);
+    transition: all 0.25s ease-in-out;
+  }
+  .pill::before {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    top: 80%;
+    right: 24px;
+    width: 17px;
+    height: 17px;
+    opacity: 0;
+    transform: translateY(-50%);
+    background: no-repeat center / contain
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E");
+    transition:
+      opacity 0.2s,
+      top 0.2s ease-in-out,
+      right 0.2s ease-in-out;
+  }
+  @media (hover: hover) and (min-width: 1024px) {
+    .pill:hover::after {
+      width: 42px;
+      height: 42px;
+      right: 10px;
+    }
+    .pill:hover::before {
+      top: 50%;
+      right: 22px;
+      opacity: 1;
+    }
+  }
+
+  /* Display headings: serif text with bold sans emphasis. */
+  .display strong {
+    @apply font-sans font-semibold tracking-[-0.03em];
+  }
+
+  /* Long-form article text. */
+  .prose-post > * + * {
+    margin-top: 1.4em;
+  }
+  .prose-post h2 {
+    @apply mt-12 font-serif text-[30px] leading-[1.1] text-ink md:text-[40px];
+  }
+  .prose-post p,
+  .prose-post li {
+    @apply text-[17px] leading-[1.7] text-ink/85 md:text-[19px];
+  }
+  .prose-post ul {
+    @apply list-disc space-y-2 pl-6 marker:text-accent;
+  }
+  .prose-post blockquote {
+    @apply border-l-4 border-accent pl-6 font-serif text-[24px] leading-[1.25] text-ink md:text-[30px];
+  }
+  .prose-post pre {
+    @apply overflow-x-auto rounded-2xl bg-ink p-6 font-mono text-[14px] leading-[1.6] text-sand;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

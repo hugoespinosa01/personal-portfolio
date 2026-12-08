@@ -1,0 +1,20 @@
+<svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 1000008374">
+<g id="Group 49560">
+<g id="Ellipse 3" style="mix-blend-mode:multiply" filter="url(#filter0_b_2460_792)">
+<circle cx="17" cy="17" r="16" stroke="#FF5925" stroke-width="1.8"/>
+</g>
+<g id="Rectangle 68" style="mix-blend-mode:multiply">
+<path d="M14.566 7.3999L24.0402 16.9999M24.0402 16.9999L14.566 26.5999M24.0402 16.9999H9.96021" stroke="#FF5925" stroke-width="1.5"/>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_b_2460_792" x="-39.8999" y="-39.8999" width="113.8" height="113.8" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feGaussianBlur in="BackgroundImageFix" stdDeviation="20"/>
+<feComposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur_2460_792"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_backgroundBlur_2460_792" result="shape"/>
+</filter>
+</defs>
+</svg>

@@ -1,0 +1,28 @@
+/* Design tokens, exposed to Tailwind as utilities (bg-ink, text-accent, font-serif…). */
+@theme {
+  --color-ink: #21242e;
+  --color-ink-deep: #121212;
+  --color-paper: #ffffff;
+  --color-sand: #fff5ec;
+  --color-mist: #eeeeee;
+  --color-muted: #737373;
+  --color-blue: #4e81ff;
+  --color-blue-deep: #0049ff;
+  --color-blue-soft: #e5ebfb;
+  --color-accent: #ff5925;
+  --color-accent-soft: #ff7d45;
+
+  --font-sans: var(--font-epilogue), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-hedvig), ui-serif, Georgia, serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
+
+  --breakpoint-sm: 600px;
+  --breakpoint-md: 1024px;
+  --breakpoint-lg: 1376px;
+  --breakpoint-xl: 1728px;
+
+  --container-layout: 1728px;
+  --container-content: 1290px;
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}

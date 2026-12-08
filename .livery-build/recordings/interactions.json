@@ -1,0 +1,62 @@
+{
+ "custom-logo-link": {
+  "kind": "hover",
+  "duration": 0,
+  "targets": [
+   {
+    "cls": null,
+    "from": {
+     "opacity": 1,
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "rotate": 0,
+     "color": "rgb(65, 105, 225)",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderColor": "rgb(65, 105, 225)",
+     "filter": "none",
+     "boxShadow": "none"
+    },
+    "to": {
+     "opacity": 1,
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "rotate": 0,
+     "color": "rgb(25, 25, 112)",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderColor": "rgb(25, 25, 112)",
+     "filter": "none",
+     "boxShadow": "none"
+    }
+   },
+   {
+    "cls": "custom-logo",
+    "from": {
+     "opacity": 1,
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "rotate": 0,
+     "color": "rgb(65, 105, 225)",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderColor": "rgb(65, 105, 225)",
+     "filter": "none",
+     "boxShadow": "none"
+    },
+    "to": {
+     "opacity": 1,
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "rotate": 0,
+     "color": "rgb(25, 25, 112)",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderColor": "rgb(25, 25, 112)",
+     "filter": "none",
+     "boxShadow": "none"
+    }
+   }
+  ]
+ }
+}

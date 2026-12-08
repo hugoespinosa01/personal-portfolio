@@ -1,0 +1,2190 @@
+{
+ "site": "https://guillermolasso.ec/",
+ "pages": [
+  "/"
+ ],
+ "files": [
+  {
+   "url": "https://guillermolasso.ec/",
+   "type": "text/html; charset=UTF-8",
+   "bytes": 364245,
+   "copy": ".livery-build/site/index.html"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/plugins/contact-form-7/includes/css/styles.css",
+   "type": "text/css",
+   "bytes": 3077,
+   "copy": ".livery-build/site/wp-content/plugins/contact-form-7/includes/css/styles.css"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/08/guillermo-lasso-mendoza.svg",
+   "type": "image/svg+xml",
+   "bytes": 20049,
+   "copy": ".livery-build/site/wp-content/uploads/2024/08/guillermo-lasso-mendoza.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/style.css",
+   "type": "text/css",
+   "bytes": 16716,
+   "copy": ".livery-build/site/wp-content/themes/lasso/style.css"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-includes/js/jquery/jquery.js",
+   "type": "text/javascript",
+   "bytes": 285334,
+   "copy": ".livery-build/site/wp-includes/js/jquery/jquery.js"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-includes/js/jquery/jquery-migrate.js",
+   "type": "text/javascript",
+   "bytes": 31978,
+   "copy": ".livery-build/site/wp-includes/js/jquery/jquery-migrate.js"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/plugins/complianz-gdpr/assets/css/cookieblocker.css",
+   "type": "text/css",
+   "bytes": 3755,
+   "copy": ".livery-build/site/wp-content/plugins/complianz-gdpr/assets/css/cookieblocker.css"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/complianz/css/banner-1-optin.css",
+   "type": "text/css",
+   "bytes": 18682,
+   "copy": ".livery-build/site/wp-content/uploads/complianz/css/banner-1-optin.css"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/scripts/main.js",
+   "type": "text/javascript",
+   "bytes": 26099,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/scripts/main.js"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/plugins/debug-log-manager/assets/js/public.js",
+   "type": "text/javascript",
+   "bytes": 804,
+   "copy": ".livery-build/site/wp-content/plugins/debug-log-manager/assets/js/public.js"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/05/cropped-favicon-32x32.webp",
+   "type": "image/webp",
+   "bytes": 472,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/styles/main.css",
+   "type": "text/css",
+   "bytes": 240124,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/styles/main.css"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/05/cropped-favicon-192x192.webp",
+   "type": "image/webp",
+   "bytes": 1818,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/05/cropped-favicon-270x270.webp",
+   "type": "image/webp",
+   "bytes": 2274,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/05/cropped-favicon-180x180.webp",
+   "type": "image/webp",
+   "bytes": 1728,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/BPM_5860-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 56526,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/lib/swiper-11.0.6/swiper.min.js",
+   "type": "text/javascript",
+   "bytes": 148887,
+   "copy": ".livery-build/site/wp-content/themes/lasso/lib/swiper-11.0.6/swiper.min.js"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/BPM_5860-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 36346,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/BPM_5860-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 9567,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/guillermo-lasso-e1722273514882.webp",
+   "type": "image/webp",
+   "bytes": 172266,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/05/example-pic-5-194x300.webp",
+   "type": "image/webp",
+   "bytes": 11130,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/BPM_5860-scaled.jpg",
+   "type": "image/jpeg",
+   "bytes": 238745,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/hincha-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 12410,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/hincha-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 90527,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/BPM_5860-1536x1024.jpg",
+   "type": "image/jpeg",
+   "bytes": 104885,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/BPM_5860-2048x1365.jpg",
+   "type": "image/jpeg",
+   "bytes": 166054,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/hincha.jpg",
+   "type": "image/jpeg",
+   "bytes": 210965,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/violeta-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 22088,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/violeta-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 156136,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/hincha-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 57099,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/violeta-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 100214,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/violeta.jpg",
+   "type": "image/jpeg",
+   "bytes": 364146,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/amazonas.jpg",
+   "type": "image/jpeg",
+   "bytes": 71728,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/amazonas-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 23231,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/viviendas-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 16677,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/viviendas-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 101601,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/05/example-pic-5.webp",
+   "type": "image/webp",
+   "bytes": 354704,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/viviendas-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 66807,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/futbol.jpg",
+   "type": "image/jpeg",
+   "bytes": 196094,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/futbol-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 17908,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/futbol-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 93980,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/leymordaza.jpg",
+   "type": "image/jpeg",
+   "bytes": 138293,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/leymordaza-201x300.jpg",
+   "type": "image/jpeg",
+   "bytes": 6783,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/leymordaza-685x1024.jpg",
+   "type": "image/jpeg",
+   "bytes": 46977,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/leymordaza-768x1148.jpg",
+   "type": "image/jpeg",
+   "bytes": 56895,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/viviendas.jpg",
+   "type": "image/jpeg",
+   "bytes": 225045,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/DCI.jpg",
+   "type": "image/jpeg",
+   "bytes": 215861,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/DCI-300x201.jpg",
+   "type": "image/jpeg",
+   "bytes": 17261,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/DCI-1024x685.jpg",
+   "type": "image/jpeg",
+   "bytes": 101425,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/DCI-768x514.jpg",
+   "type": "image/jpeg",
+   "bytes": 67720,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/escuelas.jpg",
+   "type": "image/jpeg",
+   "bytes": 215452,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/futbol-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 63297,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/escuelas-300x201.jpg",
+   "type": "image/jpeg",
+   "bytes": 15758,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/vacuna.jpg",
+   "type": "image/jpeg",
+   "bytes": 53669,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/escuelas-1024x685.jpg",
+   "type": "image/jpeg",
+   "bytes": 96388,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/escuelas-768x514.jpg",
+   "type": "image/jpeg",
+   "bytes": 63627,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/vacuna-150x150.jpg",
+   "type": "image/jpeg",
+   "bytes": 7220,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/vacuna-300x300.jpg",
+   "type": "image/jpeg",
+   "bytes": 19451,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/internet.jpg",
+   "type": "image/jpeg",
+   "bytes": 208373,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/internet-300x201.jpg",
+   "type": "image/jpeg",
+   "bytes": 14970,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/teatro.jpg",
+   "type": "image/jpeg",
+   "bytes": 78236,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/internet-1024x685.jpg",
+   "type": "image/jpeg",
+   "bytes": 98112,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/internet-768x514.jpg",
+   "type": "image/jpeg",
+   "bytes": 63752,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/teatro-200x300.jpg",
+   "type": "image/jpeg",
+   "bytes": 20389,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/tierra.jpg",
+   "type": "image/jpeg",
+   "bytes": 293777,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/tierra-300x201.jpg",
+   "type": "image/jpeg",
+   "bytes": 20428,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/tierra-1024x685.jpg",
+   "type": "image/jpeg",
+   "bytes": 134747,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/tierra-768x514.jpg",
+   "type": "image/jpeg",
+   "bytes": 88181,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/eeuu-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 16410,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/bussiness.jpg",
+   "type": "image/jpeg",
+   "bytes": 234979,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/marina.jpg",
+   "type": "image/jpeg",
+   "bytes": 10493,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/eeuu.jpg",
+   "type": "image/jpeg",
+   "bytes": 43710,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/bussiness-300x201.jpg",
+   "type": "image/jpeg",
+   "bytes": 15829,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/bussiness-1024x685.jpg",
+   "type": "image/jpeg",
+   "bytes": 98696,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/bussiness-768x514.jpg",
+   "type": "image/jpeg",
+   "bytes": 63308,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/infancia.jpg",
+   "type": "image/jpeg",
+   "bytes": 44617,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/infancia-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 16096,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/trabajadores-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 19337,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/socavon-300x201.jpg",
+   "type": "image/jpeg",
+   "bytes": 22989,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/socavon.jpg",
+   "type": "image/jpeg",
+   "bytes": 420408,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/trabajadores.jpg",
+   "type": "image/jpeg",
+   "bytes": 51541,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/socavon-1024x685.jpg",
+   "type": "image/jpeg",
+   "bytes": 179320,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/socavon-768x514.jpg",
+   "type": "image/jpeg",
+   "bytes": 113301,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/Crecimiento.png",
+   "type": "image/png",
+   "bytes": 34905,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/credito.jpg",
+   "type": "image/jpeg",
+   "bytes": 209500,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/credito-300x199.jpg",
+   "type": "image/jpeg",
+   "bytes": 14420,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/Crecimiento-300x225.png",
+   "type": "image/png",
+   "bytes": 37394,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/china.jpg",
+   "type": "image/jpeg",
+   "bytes": 72459,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/credito-1024x678.jpg",
+   "type": "image/jpeg",
+   "bytes": 92516,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/credito-768x509.jpg",
+   "type": "image/jpeg",
+   "bytes": 60509,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/china-300x168.jpg",
+   "type": "image/jpeg",
+   "bytes": 14519,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/derechos.jpg",
+   "type": "image/jpeg",
+   "bytes": 266123,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/derechos-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 19041,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/derechos-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 122449,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/derechos-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 80962,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/helicoptero-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 7752,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/helicoptero.jpg",
+   "type": "image/jpeg",
+   "bytes": 98981,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/helicoptero-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 44439,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/helicoptero-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 29021,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/hospital.jpg",
+   "type": "image/jpeg",
+   "bytes": 170439,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/hospital-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 13466,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/hospital-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 75962,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/nina.jpg",
+   "type": "image/jpeg",
+   "bytes": 157403,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/hospital-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 50538,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/nina-300x199.jpg",
+   "type": "image/jpeg",
+   "bytes": 11436,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/nina-1024x681.jpg",
+   "type": "image/jpeg",
+   "bytes": 67285,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/nina-768x511.jpg",
+   "type": "image/jpeg",
+   "bytes": 44007,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/reciclaje-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 75814,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/militares.jpg",
+   "type": "image/jpeg",
+   "bytes": 307124,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/reciclaje-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 19130,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/reciclaje.jpg",
+   "type": "image/jpeg",
+   "bytes": 248072,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/reciclaje-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 113946,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/militares-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 21649,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/militares-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 93714,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/militares-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 142260,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/riobamba-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 17286,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/riobamba-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 68919,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/riobamba.jpg",
+   "type": "image/jpeg",
+   "bytes": 227552,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/consejo.jpg",
+   "type": "image/jpeg",
+   "bytes": 203098,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/riobamba-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 104437,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/consejo-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 58121,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/consejo-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 15872,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/consejo-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 87832,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/graduados.jpg",
+   "type": "image/jpeg",
+   "bytes": 260470,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/graduados-1024x698.jpg",
+   "type": "image/jpeg",
+   "bytes": 116655,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/casa.jpg",
+   "type": "image/jpeg",
+   "bytes": 169904,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/graduados-768x524.jpg",
+   "type": "image/jpeg",
+   "bytes": 78295,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/graduados-300x205.jpg",
+   "type": "image/jpeg",
+   "bytes": 20082,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/casa-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 78331,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/casa-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 13512,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/casa-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 52185,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/inaguracion-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 127759,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/fin-ley-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 90534,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/internet.png",
+   "type": "image/png",
+   "bytes": 129179,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/inaguracion-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 84815,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/inaguracion-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 20440,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/fin-ley-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 15773,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/inaguracion.jpg",
+   "type": "image/jpeg",
+   "bytes": 280246,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/fin-ley.jpg",
+   "type": "image/jpeg",
+   "bytes": 200267,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/fin-ley-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 59969,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/vigilante.jpg",
+   "type": "image/jpeg",
+   "bytes": 218537,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/soldados.jpg",
+   "type": "image/jpeg",
+   "bytes": 315378,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/soldados-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 143471,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/vigilante-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 99219,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/vigilante-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 17209,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/vigilante-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 66010,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/soldados-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 20949,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/salario-300x181.png",
+   "type": "image/png",
+   "bytes": 22562,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/soldados-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 92983,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/salario-1024x618.png",
+   "type": "image/png",
+   "bytes": 230070,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/salario.png",
+   "type": "image/png",
+   "bytes": 86890,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/salario-768x463.png",
+   "type": "image/png",
+   "bytes": 142522,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/genero-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 11809,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/genero.jpg",
+   "type": "image/jpeg",
+   "bytes": 161545,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/salario-1536x926.png",
+   "type": "image/png",
+   "bytes": 507432,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/genero-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 67442,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/genero-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 43892,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/aeropuerto-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 16834,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/aeropuerto-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 110757,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/bahia-caraquez.jpg",
+   "type": "image/jpeg",
+   "bytes": 167891,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/aeropuerto.jpg",
+   "type": "image/jpeg",
+   "bytes": 247052,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/aeropuerto-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 72636,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/bahia-caraquez-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 12033,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/bahia-caraquez-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 48755,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/bahia-caraquez-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 74948,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/sinai-300x201.jpg",
+   "type": "image/jpeg",
+   "bytes": 13160,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/sinai.jpg",
+   "type": "image/jpeg",
+   "bytes": 41371,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/turismo.png",
+   "type": "image/png",
+   "bytes": 528562,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/turismo-300x202.png",
+   "type": "image/png",
+   "bytes": 113085,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/zambrano.jpg",
+   "type": "image/jpeg",
+   "bytes": 48487,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/zambrano-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 15483,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/instituto.jpg",
+   "type": "image/jpeg",
+   "bytes": 330292,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/costarica.jpg",
+   "type": "image/jpeg",
+   "bytes": 53881,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/instituto-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 16475,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/instituto-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 137194,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/instituto-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 84963,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/costarica-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 17418,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/sanitarios.jpg",
+   "type": "image/jpeg",
+   "bytes": 284167,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/sanitarios-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 21604,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/sanitarios-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 130372,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/sanitarios-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 86599,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/becarios-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 19986,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/becarios.jpg",
+   "type": "image/jpeg",
+   "bytes": 247963,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/becarios-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 114606,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/lagarto.jpg",
+   "type": "image/jpeg",
+   "bytes": 46321,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/becarios-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 76774,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/lagarto-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 16418,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/china-comercio-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 13086,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/china-comercio-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 48478,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/china-comercio.jpg",
+   "type": "image/jpeg",
+   "bytes": 162095,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/china-comercio-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 72878,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/policias.jpg",
+   "type": "image/jpeg",
+   "bytes": 236064,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/policias-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 17920,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/policias-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 107665,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/policias-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 70895,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/municion.jpg",
+   "type": "image/jpeg",
+   "bytes": 153029,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/municion-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 11403,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/municion-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 41671,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/droga.jpg",
+   "type": "image/jpeg",
+   "bytes": 310415,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/municion-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 63962,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/droga-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 21193,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/droga-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 136340,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/droga-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 88934,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/cine-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 15356,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/cine-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 88418,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/mascarillas.jpg",
+   "type": "image/jpeg",
+   "bytes": 235613,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/cine.jpg",
+   "type": "image/jpeg",
+   "bytes": 195029,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/cine-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 58499,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/mascarillas-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 17220,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/mascarillas-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 102272,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/mascarillas-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 66220,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/fortalece-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 75477,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/fortalece-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 18770,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/fortalece.jpg",
+   "type": "image/jpeg",
+   "bytes": 256307,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/centros-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 17804,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/fortalece-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 114558,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/centros-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 103905,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/centros.jpg",
+   "type": "image/jpeg",
+   "bytes": 233189,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/centros-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 69393,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/cooperacion.jpg",
+   "type": "image/jpeg",
+   "bytes": 209947,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/cooperacion-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 62642,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/cooperacion-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 15502,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/cooperacion-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 95675,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/colegio-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 19379,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/colegio.jpg",
+   "type": "image/jpeg",
+   "bytes": 272896,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/colegio-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 122509,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/colegio-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 80664,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/periodistas-300x209.jpg",
+   "type": "image/jpeg",
+   "bytes": 17667,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/periodistas.jpg",
+   "type": "image/jpeg",
+   "bytes": 266534,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/periodistas-768x534.jpg",
+   "type": "image/jpeg",
+   "bytes": 77364,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/futuro.jpg",
+   "type": "image/jpeg",
+   "bytes": 269009,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/periodistas-1024x712.jpg",
+   "type": "image/jpeg",
+   "bytes": 118473,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/futuro-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 120732,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/futuro-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 19486,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/futuro-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 79409,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/blindados-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 17233,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/economia-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 16602,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/blindados.jpg",
+   "type": "image/jpeg",
+   "bytes": 52210,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/urbana.jpg",
+   "type": "image/jpeg",
+   "bytes": 44488,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/economia.jpg",
+   "type": "image/jpeg",
+   "bytes": 47859,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/urbana-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 14799,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/casas.jpg",
+   "type": "image/jpeg",
+   "bytes": 344490,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/casas-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 19556,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/casas-1024x683.jpg",
+   "type": "image/jpeg",
+   "bytes": 145921,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/casas-768x512.jpg",
+   "type": "image/jpeg",
+   "bytes": 92525,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/pedernales-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 9628,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/penitenciario-e1722273590889.png",
+   "type": "image/png",
+   "bytes": 312847,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/pedernales.jpg",
+   "type": "image/jpeg",
+   "bytes": 29761,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/corea.jpg",
+   "type": "image/jpeg",
+   "bytes": 34867,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/corea-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 12236,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/terrorismo.jpg",
+   "type": "image/jpeg",
+   "bytes": 50823,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/terrorismo-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 15916,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/medicajpg.jpg",
+   "type": "image/jpeg",
+   "bytes": 37618,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/ambulancias.png",
+   "type": "image/png",
+   "bytes": 505156,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/medicajpg-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 13296,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/chalecos-300x200.jpg",
+   "type": "image/jpeg",
+   "bytes": 23901,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/chalecos.jpg",
+   "type": "image/jpeg",
+   "bytes": 72931,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/06/ambulancias-300x179.png",
+   "type": "image/png",
+   "bytes": 103177,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/08/de-empresario-a-presidente.webp",
+   "type": "image/webp",
+   "bytes": 371178,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/05/publicacion-destacada-768x709.webp",
+   "type": "image/webp",
+   "bytes": 39428,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/08/de-empresario-a-presidente-300x210.webp",
+   "type": "image/webp",
+   "bytes": 17072,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/05/publicacion-destacada.webp",
+   "type": "image/webp",
+   "bytes": 273296,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/05/publicacion-destacada-300x277.webp",
+   "type": "image/webp",
+   "bytes": 11052,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2026/11/Portada-Salvando-vidas-225x300.png",
+   "type": "image/png",
+   "bytes": 63895,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2026/11/Portada-Salvando-vidas-768x1024.png",
+   "type": "image/png",
+   "bytes": 772791,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-28-at-07.16.56-scaled.jpeg",
+   "type": "image/jpeg",
+   "bytes": 404555,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2026/11/Portada-Salvando-vidas.png",
+   "type": "image/png",
+   "bytes": 1701080,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-28-at-07.16.56-1024x683.jpeg",
+   "type": "image/jpeg",
+   "bytes": 93643,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-28-at-07.16.56-300x200.jpeg",
+   "type": "image/jpeg",
+   "bytes": 13429,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-28-at-07.16.56-2048x1366.jpeg",
+   "type": "image/jpeg",
+   "bytes": 282484,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-28-at-07.16.56-1536x1024.jpeg",
+   "type": "image/jpeg",
+   "bytes": 177567,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-14-at-12.18.52.jpeg",
+   "type": "image/jpeg",
+   "bytes": 88389,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-28-at-07.16.56-768x512.jpeg",
+   "type": "image/jpeg",
+   "bytes": 59216,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-14-at-12.18.52-300x200.jpeg",
+   "type": "image/jpeg",
+   "bytes": 10852,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-14-at-12.18.52-1024x683.jpeg",
+   "type": "image/jpeg",
+   "bytes": 64752,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-14-at-12.18.52-768x512.jpeg",
+   "type": "image/jpeg",
+   "bytes": 42159,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2026/09/AZNAR-GUAYAQUIL-2-scaled.jpeg",
+   "type": "image/jpeg",
+   "bytes": 418233,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2026/09/AZNAR-GUAYAQUIL-2-300x200.jpeg",
+   "type": "image/jpeg",
+   "bytes": 11266,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2026/09/AZNAR-GUAYAQUIL-2-1024x683.jpeg",
+   "type": "image/jpeg",
+   "bytes": 71534,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2026/09/AZNAR-GUAYAQUIL-2-2048x1366.jpeg",
+   "type": "image/jpeg",
+   "bytes": 270055,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2026/09/AZNAR-GUAYAQUIL-2-768x512.jpeg",
+   "type": "image/jpeg",
+   "bytes": 44755,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2026/09/AZNAR-GUAYAQUIL-2-1536x1024.jpeg",
+   "type": "image/jpeg",
+   "bytes": 153600,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/05/fundacion.webp",
+   "type": "image/webp",
+   "bytes": 548240,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-includes/js/dist/i18n.js",
+   "type": "text/javascript",
+   "bytes": 15725,
+   "copy": ".livery-build/site/wp-includes/js/dist/i18n.js"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/uploads/2024/05/fundacion-296x300.webp",
+   "type": "image/webp",
+   "bytes": 18748,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-includes/js/dist/hooks.js",
+   "type": "text/javascript",
+   "bytes": 12299,
+   "copy": ".livery-build/site/wp-includes/js/dist/hooks.js"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/plugins/complianz-gdpr/cookiebanner/js/complianz.js",
+   "type": "text/javascript",
+   "bytes": 95366,
+   "copy": ".livery-build/site/wp-content/plugins/complianz-gdpr/cookiebanner/js/complianz.js"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/js/navigation.js",
+   "type": "text/javascript",
+   "bytes": 2980,
+   "copy": ".livery-build/site/wp-content/themes/lasso/js/navigation.js"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/plugins/contact-form-7/includes/js/index.js",
+   "type": "text/javascript",
+   "bytes": 12924,
+   "copy": ".livery-build/site/wp-content/plugins/contact-form-7/includes/js/index.js"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/plugins/contact-form-7/includes/swv/js/index.js",
+   "type": "text/javascript",
+   "bytes": 18307,
+   "copy": ".livery-build/site/wp-content/plugins/contact-form-7/includes/swv/js/index.js"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-includes/js/wp-emoji.js",
+   "type": "text/javascript",
+   "bytes": 8792,
+   "copy": ".livery-build/site/wp-includes/js/wp-emoji.js"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-includes/js/wp-emoji-loader.js",
+   "type": "text/javascript",
+   "bytes": 13357,
+   "copy": ".livery-build/site/wp-includes/js/wp-emoji-loader.js"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-includes/js/twemoji.js",
+   "type": "text/javascript",
+   "bytes": 37180,
+   "copy": ".livery-build/site/wp-includes/js/twemoji.js"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-next.svg",
+   "type": "image/svg+xml",
+   "bytes": 1148,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-next.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-prev.svg",
+   "type": "image/svg+xml",
+   "bytes": 1260,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-prev.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/bg-cookies.webp",
+   "type": "image/webp",
+   "bytes": 370128,
+   "copy": null
+  },
+  {
+   "url": "https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&family=Hedvig+Letters+Serif:opsz@12..24&display=swap",
+   "type": "text/css; charset=utf-8",
+   "bytes": 6363,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-menu.svg",
+   "type": "image/svg+xml",
+   "bytes": 788,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-menu.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-button.svg",
+   "type": "image/svg+xml",
+   "bytes": 688,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-button.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/guillermo-lasso.svg",
+   "type": "image/svg+xml",
+   "bytes": 9863,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/guillermo-lasso.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/bg-navigation.webp",
+   "type": "image/webp",
+   "bytes": 376214,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-external.svg",
+   "type": "image/svg+xml",
+   "bytes": 258,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-external.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-external-blue.svg",
+   "type": "image/svg+xml",
+   "bytes": 260,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-external-blue.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-down.svg",
+   "type": "image/svg+xml",
+   "bytes": 264,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-down.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-down-blue.svg",
+   "type": "image/svg+xml",
+   "bytes": 304,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-down-blue.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-search.svg",
+   "type": "image/svg+xml",
+   "bytes": 462,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-search.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/bg-searching.webp",
+   "type": "image/webp",
+   "bytes": 518734,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-search-white.svg",
+   "type": "image/svg+xml",
+   "bytes": 462,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-search-white.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-searching.svg",
+   "type": "image/svg+xml",
+   "bytes": 439,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-searching.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-delete.svg",
+   "type": "image/svg+xml",
+   "bytes": 324,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-delete.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-close.svg",
+   "type": "image/svg+xml",
+   "bytes": 1424,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-close.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/bg-actualidad.webp",
+   "type": "image/webp",
+   "bytes": 383334,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/bg-white.webp",
+   "type": "image/webp",
+   "bytes": 224330,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/bg-blue.webp",
+   "type": "image/webp",
+   "bytes": 541816,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-dot.svg",
+   "type": "image/svg+xml",
+   "bytes": 899,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-dot.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-quote.svg",
+   "type": "image/svg+xml",
+   "bytes": 1466,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-quote.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/bg-hero.webp",
+   "type": "image/webp",
+   "bytes": 284380,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/bg-grey.webp",
+   "type": "image/webp",
+   "bytes": 449154,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-next-white.svg",
+   "type": "image/svg+xml",
+   "bytes": 854,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-next-white.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-link.svg",
+   "type": "image/svg+xml",
+   "bytes": 991,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-link.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-next-blue.svg",
+   "type": "image/svg+xml",
+   "bytes": 854,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-next-blue.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-prev-white.svg",
+   "type": "image/svg+xml",
+   "bytes": 917,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-prev-white.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-prev-blue.svg",
+   "type": "image/svg+xml",
+   "bytes": 917,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-prev-blue.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-scroll.svg",
+   "type": "image/svg+xml",
+   "bytes": 293,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-scroll.svg"
+  },
+  {
+   "url": "https://github.com/jquery/jquery/blob/3.6.0/src/css.js",
+   "type": "text/html; charset=utf-8",
+   "bytes": 505254,
+   "copy": ".livery-build/site/_hosts/github.com/jquery/jquery/blob/3.6.0/src/css.js/index.html"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/bg-beige.webp",
+   "type": "image/webp",
+   "bytes": 714588,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-asterisk.svg",
+   "type": "image/svg+xml",
+   "bytes": 2034,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-asterisk.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/bg-purple.webp",
+   "type": "image/webp",
+   "bytes": 286788,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/bg-black.webp",
+   "type": "image/webp",
+   "bytes": 318648,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-dot-active.svg",
+   "type": "image/svg+xml",
+   "bytes": 857,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-dot-active.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/bg-blue-expanded.webp",
+   "type": "image/webp",
+   "bytes": 261956,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-down-orange.svg",
+   "type": "image/svg+xml",
+   "bytes": 249,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-down-orange.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/bg-paper-black.webp",
+   "type": "image/webp",
+   "bytes": 316994,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-external-orange.svg",
+   "type": "image/svg+xml",
+   "bytes": 515,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-external-orange.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-simple-dot.svg",
+   "type": "image/svg+xml",
+   "bytes": 532,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-simple-dot.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/bg-purple-light.webp",
+   "type": "image/webp",
+   "bytes": 408196,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/guillermo-lasso-estudios.webp",
+   "type": "image/webp",
+   "bytes": 346174,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/pic-biography-1.webp",
+   "type": "image/webp",
+   "bytes": 378644,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/bg-sand.webp",
+   "type": "image/webp",
+   "bytes": 72,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-foundation.svg",
+   "type": "image/svg+xml",
+   "bytes": 2927,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-foundation.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/bg-banner-v3.webp",
+   "type": "image/webp",
+   "bytes": 429244,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/bg-paper.webp",
+   "type": "image/webp",
+   "bytes": 227444,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-play.svg",
+   "type": "image/svg+xml",
+   "bytes": 915,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-play.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/bg-paper-black-alt.webp",
+   "type": "image/webp",
+   "bytes": 352028,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-quote-orange.svg",
+   "type": "image/svg+xml",
+   "bytes": 1494,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-quote-orange.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-dropdown.svg",
+   "type": "image/svg+xml",
+   "bytes": 922,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-dropdown.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/bg-dropdown.webp",
+   "type": "image/webp",
+   "bytes": 158946,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-more.svg",
+   "type": "image/svg+xml",
+   "bytes": 346,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-more.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-more-orange.svg",
+   "type": "image/svg+xml",
+   "bytes": 345,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-more-orange.svg"
+  },
+  {
+   "url": "https://fonts.gstatic.com/s/epilogue/v20/O4ZXFGj5hxF0EhjimlIhggoykg.woff2",
+   "type": "font/woff2",
+   "bytes": 37560,
+   "copy": null
+  },
+  {
+   "url": "https://fonts.gstatic.com/s/epilogue/v20/O4ZXFGj5hxF0EhjimlIhggQyklmd.woff2",
+   "type": "font/woff2",
+   "bytes": 33956,
+   "copy": null
+  },
+  {
+   "url": "https://fonts.gstatic.com/s/epilogue/v20/O4ZRFGj5hxF0EhjimlIqsggqlg.woff2",
+   "type": "font/woff2",
+   "bytes": 32716,
+   "copy": null
+  },
+  {
+   "url": "https://fonts.gstatic.com/s/epilogue/v20/O4ZRFGj5hxF0EhjimlIrsggqlg.woff2",
+   "type": "font/woff2",
+   "bytes": 11688,
+   "copy": null
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-arrow-next.svg",
+   "type": "image/svg+xml",
+   "bytes": 862,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-arrow-next.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/ico-arrow-prev.svg",
+   "type": "image/svg+xml",
+   "bytes": 911,
+   "copy": ".livery-build/site/wp-content/themes/lasso/assets/images/ico-arrow-prev.svg"
+  },
+  {
+   "url": "https://guillermolasso.ec/wp-content/themes/lasso/assets/images/bg-error404.webp",
+   "type": "image/webp",
+   "bytes": 244160,
+   "copy": null
+  },
+  {
+   "url": "https://fonts.gstatic.com/s/epilogue/v20/O4ZRFGj5hxF0EhjimlIksgg.woff2",
+   "type": "font/woff2",
+   "bytes": 35700,
+   "copy": null
+  },
+  {
+   "url": "https://fonts.gstatic.com/s/hedviglettersserif/v7/OD5cuN2I2mekHmyoU1Kj2AXOd5_7v7gIDn-Mghclfg.woff2",
+   "type": "font/woff2",
+   "bytes": 26136,
+   "copy": null
+  },
+  {
+   "url": "https://fonts.gstatic.com/s/hedviglettersserif/v7/OD5cuN2I2mekHmyoU1Kj2AXOd5_7v7gIDn-eghclfg.woff2",
+   "type": "font/woff2",
+   "bytes": 17952,
+   "copy": null
+  },
+  {
+   "url": "https://fonts.gstatic.com/s/hedviglettersserif/v7/OD5cuN2I2mekHmyoU1Kj2AXOd5_7v7gIDn_wghc.woff2",
+   "type": "font/woff2",
+   "bytes": 34660,
+   "copy": null
+  },
+  {
+   "url": "https://fonts.gstatic.com/s/hedviglettersserif/v7/OD5cuN2I2mekHmyoU1Kj2AXOd5_7v7gIDn_-ghclfg.woff2",
+   "type": "font/woff2",
+   "bytes": 13252,
+   "copy": null
+  },
+  {
+   "url": "https://fonts.gstatic.com/s/epilogue/v20/O4ZXFGj5hxF0EhjimlIhggUyklmd.woff2",
+   "type": "font/woff2",
+   "bytes": 12260,
+   "copy": null
+  },
+  {
+   "url": "https://github.com/Modernizr/Modernizr/blob/master/feature-detects/svg/asimg.js",
+   "type": "text/html; charset=utf-8",
+   "bytes": 193480,
+   "copy": ".livery-build/site/_hosts/github.com/Modernizr/Modernizr/blob/master/feature-detects/svg/asimg.js/index.html"
+  }
+ ],
+ "failed": [
+  "https://plugins.svn.wordpress.org/javascript-error-reporting-client/tags/1.0.3/public/js/jerc.js",
+  "https://guillermolasso.ec/wp-includes/js/types"
+ ]
+}
