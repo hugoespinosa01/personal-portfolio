@@ -10,6 +10,7 @@ export type ExperienceItem = {
   company: string;
   location: string;
   summary: string;
+  details?: { label: string; value: string }[];
   achievements: string[];
   stack: string[];
 };

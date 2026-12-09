@@ -1,6 +1,7 @@
 import Hero from "@/components/home/Hero";
 import Stats from "@/components/home/Stats";
 import Experience from "@/components/home/Experience";
+import Certifications from "@/components/home/Certifications";
 import Quote from "@/components/home/Quote";
 import AboutBanner from "@/components/home/AboutBanner";
 import Skills from "@/components/home/Skills";
@@ -13,6 +14,7 @@ export default function Home() {
       <Hero />
       <Stats />
       <Experience />
+      <Certifications />
       <Quote />
       <AboutBanner />
       <Skills />

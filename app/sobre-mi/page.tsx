@@ -4,6 +4,7 @@ import PageIntro from "@/components/ui/PageIntro";
 import Portrait from "@/components/ui/Portrait";
 import RichTitle from "@/components/ui/RichTitle";
 import Experience from "@/components/home/Experience";
+import Certifications from "@/components/home/Certifications";
 import Skills from "@/components/home/Skills";
 import Contact from "@/components/home/Contact";
 import Reveal from "@/components/interactions/Reveal";
@@ -55,6 +56,7 @@ export default function AboutPage() {
       </section>
 
       <Experience />
+      <Certifications />
       <Skills />
       <Contact />
     </>

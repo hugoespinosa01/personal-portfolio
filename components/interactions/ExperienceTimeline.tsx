@@ -9,17 +9,20 @@ export default function ExperienceTimeline({ items }: { items: ExperienceItem[] 
   const [index, setIndex] = useState(0);
   const cardRef = useRef<HTMLDivElement>(null);
   const tabsRef = useRef<HTMLDivElement>(null);
-  const first = useRef(true);
+  // Last index shown: on mount (and React's dev double-run) it equals index, so nothing moves.
+  const shown = useRef(index);
   const item = items[index];
 
   useEffect(() => {
-    if (first.current) {
-      first.current = false;
-      return;
-    }
+    if (shown.current === index) return;
+    shown.current = index;
     const card = cardRef.current;
-    const tab = tabsRef.current?.querySelector<HTMLElement>(`[data-index="${index}"]`);
-    tab?.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
+    const tabs = tabsRef.current;
+    const tab = tabs?.querySelector<HTMLElement>(`[data-index="${index}"]`);
+    // Center the tab inside the tab row only; scrollIntoView would also scroll the page.
+    if (tabs && tab) {
+      tabs.scrollTo({ left: tab.offsetLeft - (tabs.clientWidth - tab.offsetWidth) / 2, behavior: "smooth" });
+    }
     if (!card || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const anim = animate(card, { opacity: [0, 1], transform: ["translateY(16px)", "translateY(0px)"] }, { duration: 0.45, ease: [0.22, 1, 0.36, 1] });
     return () => anim.stop();
@@ -34,7 +37,7 @@ export default function ExperienceTimeline({ items }: { items: ExperienceItem[] 
 
   return (
     <div>
-      <div ref={tabsRef} role="tablist" aria-label="Años" onKeyDown={onKeyDown} className="-mx-[18px] flex gap-2 overflow-x-auto px-[18px] pb-2 [scrollbar-width:none] md:mx-0 md:px-0">
+      <div ref={tabsRef} role="tablist" aria-label="Años" onKeyDown={onKeyDown} className="relative -mx-[18px] flex gap-2 overflow-x-auto px-[18px] pb-2 [scrollbar-width:none] md:mx-0 md:px-0">
         {items.map((it, i) => (
           <button
             key={it.year + i}
@@ -71,14 +74,26 @@ export default function ExperienceTimeline({ items }: { items: ExperienceItem[] 
             <p className="mt-6 text-[16px] leading-[1.48] md:text-[18px]">{item.summary}</p>
           </div>
           <div className="flex flex-col">
-            <ul className="space-y-4">
-              {item.achievements.map((a) => (
-                <li key={a} className="flex gap-4 border-b border-ink/10 pb-4 text-[16px] leading-[1.48] md:text-[18px]">
-                  <span className="mt-2 h-2.5 w-2.5 shrink-0 rounded-full bg-blue" />
-                  {a}
-                </li>
-              ))}
-            </ul>
+            {item.details?.length ? (
+              <dl className="border-t-[1.8px] border-ink">
+                {item.details.map((d) => (
+                  <div key={d.label} className="grid gap-1 border-b border-ink/10 py-4 sm:grid-cols-[160px_1fr] sm:gap-4">
+                    <dt className="text-[14px] font-semibold tracking-[0.04em] text-accent uppercase">{d.label}</dt>
+                    <dd className="text-[16px] leading-[1.4] md:text-[18px]">{d.value}</dd>
+                  </div>
+                ))}
+              </dl>
+            ) : null}
+            {item.achievements.length > 0 ? (
+              <ul className="mt-6 space-y-4">
+                {item.achievements.map((a) => (
+                  <li key={a} className="flex gap-4 border-b border-ink/10 pb-4 text-[16px] leading-[1.48] md:text-[18px]">
+                    <span className="mt-2 h-2.5 w-2.5 shrink-0 rounded-full bg-blue" />
+                    {a}
+                  </li>
+                ))}
+              </ul>
+            ) : null}
             {item.stack.length > 0 ? (
               <ul className="mt-6 flex flex-wrap gap-2">
                 {item.stack.map((s) => (

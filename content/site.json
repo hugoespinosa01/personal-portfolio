@@ -9,19 +9,20 @@
     "firstName": "Hugo",
     "lastName": "Espinosa",
     "role": "Desarrollador de software",
-    "location": "Ecuador",
-    "email": "tu-correo@ejemplo.com",
-    "photo": "",
+    "location": "Guayaquil, Ecuador",
+    "email": "espinosah698@gmail.com",
+    "photo": "/me/hugo-espinosa.jpg",
     "photoAlt": "Retrato de Hugo Espinosa",
     "socials": [
       { "label": "LinkedIn", "href": "https://www.linkedin.com/in/hugoespinosa-developer/" },
-      { "label": "GitHub", "href": "https://github.com/" },
-      { "label": "Email", "href": "mailto:tu-correo@ejemplo.com" }
+      { "label": "GitHub", "href": "https://github.com/hugoespinosa01" },
+      { "label": "Email", "href": "mailto:espinosah698@gmail.com" }
     ]
   },
   "nav": [
     { "label": "Sobre mí", "href": "/sobre-mi" },
     { "label": "Experiencia", "href": "/#experiencia" },
+    { "label": "Certificaciones", "href": "/#certificaciones" },
     { "label": "Blog", "href": "/blog" },
     { "label": "Contacto", "href": "/#contacto" }
   ],
@@ -33,7 +34,7 @@
       { "text": " que resuelve " },
       { "text": "problemas reales", "strong": true }
     ],
-    "intro": "Desarrollador que disfruta convertir ideas y procesos de negocio en productos simples, rápidos y fáciles de mantener.",
+    "intro": "Ingeniero en Ciencias de la Computación con más de cuatro años en desarrollo web, implementación de ERP y análisis de datos. Convierto requisitos del negocio en soluciones que optimizan y automatizan procesos.",
     "cards": [
       { "kicker": "Trayectoria", "title": "Mi experiencia", "href": "/#experiencia" },
       { "kicker": "Quién soy", "title": "Sobre mí", "href": "/sobre-mi" },
@@ -41,62 +42,105 @@
     ]
   },
   "stats": [
-    { "value": "+5", "label": "años construyendo software" },
-    { "value": "+20", "label": "proyectos entregados" },
+    { "value": "+4", "label": "años construyendo software" },
+    { "value": "10", "label": "certificaciones y credenciales" },
     { "value": "∞", "label": "ganas de aprender" }
   ],
   "experience": {
     "kicker": "Trayectoria",
     "title": "Experiencia",
-    "intro": "Los lugares donde he aprendido, construido y crecido como desarrollador.",
+    "intro": "Los lugares donde he aprendido, construido y crecido: desarrollo web, implementación de ERP y consultoría.",
     "items": [
       {
+        "year": "2026",
+        "period": "Ago 2026 — Hoy",
+        "role": "Desarrollador semisenior",
+        "company": "Aniprotein",
+        "location": "Samborondón, Ecuador",
+        "summary": "Desarrollo de software para la operación de la empresa, convirtiendo requisitos del negocio en soluciones que optimizan y automatizan procesos.",
+        "details": [
+          { "label": "Jornada", "value": "Completa" },
+          { "label": "Modalidad", "value": "Híbrido" },
+          { "label": "Ubicación", "value": "Samborondón, Guayas" }
+        ],
+        "achievements": [],
+        "stack": []
+      },
+      {
+        "year": "2025",
+        "period": "May 2025 — Hoy",
+        "role": "Consultor técnico funcional",
+        "company": "EIKON | XRM Corp",
+        "location": "Remoto",
+        "summary": "Puente entre el negocio y la tecnología: levantamiento de requisitos, implementación de ERP y acompañamiento a clientes.",
+        "details": [
+          { "label": "Modalidad", "value": "Remoto" },
+          { "label": "Desde", "value": "Mayo 2025" }
+        ],
+        "achievements": [],
+        "stack": []
+      },
+      {
         "year": "2023",
-        "period": "2023 — Hoy",
-        "role": "Desarrollador Full Stack",
-        "company": "Empresa actual",
-        "location": "Ecuador",
-        "summary": "Diseño y desarrollo de aplicaciones internas y herramientas que automatizan procesos del negocio.",
-        "achievements": [
-          "Describe aquí un logro concreto, idealmente con un número.",
-          "Otro resultado del que estés orgulloso.",
-          "Una responsabilidad o tecnología clave del puesto."
-        ],
-        "stack": ["TypeScript", "React", "Node.js", "SQL"]
-      },
-      {
-        "year": "2021",
-        "period": "2021 — 2023",
+        "period": "Ago 2023 — May 2025",
         "role": "Desarrollador de software",
-        "company": "Empresa anterior",
-        "location": "Ecuador",
-        "summary": "Desarrollo de funcionalidades de punta a punta, desde la base de datos hasta la interfaz.",
-        "achievements": [
-          "Un proyecto importante que lideraste o en el que participaste.",
-          "Cómo mejoraste el rendimiento, la calidad o la experiencia del usuario."
+        "company": "EIKON | XRM Corp",
+        "location": "Guayaquil, Ecuador",
+        "summary": "Desarrollo de software e implementación de soluciones ERP para clientes de la consultora.",
+        "details": [
+          { "label": "Duración", "value": "1 año y 10 meses" },
+          { "label": "Ubicación", "value": "Guayaquil, Guayas" }
         ],
-        "stack": ["JavaScript", "APIs REST", "Git"]
+        "achievements": [],
+        "stack": []
       },
       {
-        "year": "2019",
-        "period": "2019 — 2021",
-        "role": "Primeros pasos",
-        "company": "Primer empleo o prácticas",
-        "location": "Ecuador",
-        "summary": "Donde empezó todo: los primeros proyectos reales y las lecciones que todavía aplico.",
-        "achievements": ["Lo que aprendiste en tu primer trabajo como desarrollador."],
-        "stack": ["HTML", "CSS", "JavaScript"]
+        "year": "2022",
+        "period": "Jul 2022 — Ago 2023",
+        "role": "Desarrollador front-end",
+        "company": "Kruger Corp",
+        "location": "Guayaquil, Ecuador",
+        "summary": "Desarrollo de interfaces de aplicaciones web: donde empezó mi camino profesional como desarrollador.",
+        "details": [
+          { "label": "Jornada", "value": "Completa" },
+          { "label": "Duración", "value": "1 año y 2 meses" },
+          { "label": "Ubicación", "value": "Guayaquil, Guayas" }
+        ],
+        "achievements": [],
+        "stack": []
       },
       {
         "year": "Estudios",
         "period": "Formación",
-        "role": "Título universitario",
-        "company": "Universidad",
-        "location": "Ecuador",
-        "summary": "Formación en ingeniería o ciencias de la computación, cursos y certificaciones.",
-        "achievements": ["Certificaciones, cursos o bootcamps relevantes."],
+        "role": "Ingeniería en Ciencias de la Computación",
+        "company": "Universidad Católica de Santiago de Guayaquil",
+        "location": "Guayaquil",
+        "summary": "Formación como Ingeniero en Ciencias de la Computación, complementada con certificaciones en la nube, datos e inteligencia artificial.",
+        "details": [
+          { "label": "Título", "value": "Ingeniero en Ciencias de la Computación" },
+          { "label": "Inglés", "value": "B2 Avanzado (TOEFL iBT)" }
+        ],
+        "achievements": [],
         "stack": []
       }
+    ]
+  },
+  "certifications": {
+    "kicker": "Credenciales",
+    "title": "Licencias y certificaciones",
+    "intro": "Nube, datos, inteligencia artificial e idiomas: lo que he validado fuera del trabajo diario.",
+    "labels": { "issued": "Emitido", "expires": "Vigente hasta", "credential": "ID de credencial" },
+    "items": [
+      { "name": "AWS Certified Cloud Practitioner", "issuer": "Amazon Web Services (AWS)", "logo": "/logos/aws.svg", "issued": "2025-08", "expires": "2028-08", "credentialId": "", "featured": true },
+      { "name": "Microsoft Certified: Azure AI Engineer Associate", "issuer": "Microsoft", "logo": "/logos/microsoft.svg", "issued": "2025-07", "expires": "2027-07", "credentialId": "AEE70B9D1A97E48E", "featured": true },
+      { "name": "Certificado B2 Avanzado — TOEFL iBT", "issuer": "TOEFL iBT", "logo": "/logos/toefl.svg", "issued": "", "expires": "", "credentialId": "", "featured": true },
+      { "name": "AWS From Zero To Hero SMB", "issuer": "Amazon Web Services (AWS)", "logo": "/logos/aws.svg", "issued": "2025-07", "expires": "", "credentialId": "", "featured": false },
+      { "name": "Workshop on Design Thinking & Innovation Mindset", "issuer": "Universidad ECOTEC", "logo": "/logos/ecotec.png", "issued": "2025-04", "expires": "", "credentialId": "6d899547-9f32-40b3-bc4e-9b758969d680", "featured": false },
+      { "name": "Ingeniería de Datos con Microsoft Fabric", "issuer": "Smart Data", "logo": "", "issued": "2025-03", "expires": "", "credentialId": "SDIDF-20250212", "featured": false },
+      { "name": "Excelencia en el servicio al cliente y manejo de objeciones", "issuer": "Ideal Consulting Ecuador", "logo": "", "issued": "2024-03", "expires": "", "credentialId": "MDT-SCP-2023-0060", "featured": false },
+      { "name": "Microsoft 365 Certified: Fundamentals", "issuer": "Microsoft", "logo": "/logos/microsoft.svg", "issued": "2024-03", "expires": "", "credentialId": "77EAEE5533AE69F9", "featured": false },
+      { "name": "Introduction to Packet Tracer", "issuer": "Cisco", "logo": "/logos/cisco.svg", "issued": "2023-11", "expires": "", "credentialId": "", "featured": false },
+      { "name": "Certificate of IEEE Membership", "issuer": "IEEE", "logo": "/logos/ieee.svg", "issued": "2023-10", "expires": "2023-12", "credentialId": "", "featured": false }
     ]
   },
   "quote": {
@@ -139,8 +183,8 @@
       { "text": " el problema antes de escribir la primera línea" }
     ],
     "paragraphs": [
-      "Soy Hugo Espinosa, desarrollador de software. Me motiva construir herramientas que la gente realmente usa y que le hacen el trabajo más fácil.",
-      "Escribe aquí tu historia: cómo llegaste a la programación, qué te apasiona de tu trabajo y qué tipo de retos buscas. Este texto vive en content/site.json.",
+      "Soy Hugo Espinosa Martínez, Ingeniero en Ciencias de la Computación con más de cuatro años de experiencia en desarrollo web, implementación de ERP y análisis de datos.",
+      "Me especializo en convertir requisitos empresariales en soluciones tecnológicas que optimizan y automatizan procesos. Me oriento a resultados y a la innovación, con un interés continuo por aprender y por la transformación digital.",
       "Cuando no estoy programando, me encontrarás aprendiendo algo nuevo, leyendo o compartiendo tiempo con mi gente."
     ],
     "valuesTitle": "Cómo trabajo",
@@ -161,7 +205,7 @@
     "title": "¿Construimos algo juntos?",
     "text": "Estoy abierto a nuevos proyectos, colaboraciones y conversaciones sobre tecnología. Escríbeme y te respondo lo antes posible.",
     "strong": "Hablemos.",
-    "button": { "label": "Escríbeme", "href": "mailto:tu-correo@ejemplo.com" }
+    "button": { "label": "Escríbeme", "href": "mailto:espinosah698@gmail.com" }
   },
   "footer": {
     "tagline": "Desarrollador de software.",
